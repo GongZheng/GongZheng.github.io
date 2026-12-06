@@ -1,0 +1,142 @@
+- name: Conference papers
+  entries:
+    - >-
+      Liangju Zhao, Yufeng Tang, Di Li, Chun Li, Zheng Gong*, Fan Zhang. Fix Decoded Difference Fault Analysis on ARX-based White-box Implementations. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, accepted.
+    - >-
+      Di Li, Chun Li, Yufeng Tang, Yupeng Zhang, Zheng Gong*. Portability of Profiling Side-channel Analysis: A Case Study Using Adjustable Implementations of Block Ciphers. IEEE Transactions on Information Forensics and Security, vol. 21, pp. 1021-1035, 2026, DOI:10.1109/TIFS.2026.3651997.
+    - >-
+      Di Li, Zheng Gong*, Yufeng Tang, Chun Li. DS-NSCA: Differentiable Search for Non-Profiling Side-channel Analysis. CHES 2026 issue 2.
+    - >-
+      Yufeng Tang, Zheng Gong*, Jian Guo, Xiaoyang Dong, Liangju Zhao. Towards Combined Countermeasures against Differential Computation and Fault Analysis: An Approach with the ASASA Structure. ASIACRYPT 2025. Lecture Notes in Computer Science, vol 16246. Springer, Singapore. https://doi.org/10.1007/978-981-95-5096-8_14.
+    - >-
+      Shutong Liu, Liping Zhuang, Jin Peng, Yuying Lin and Zheng Gong. A Structured Chinese Encoding Framwork for Multi-Field Encrypted Fuzzy Query with Non-Bootstrapping CKKS, ML4CS 2025, Springer LNCS.
+    - >- 
+      Liangju Zhao, Luoqi Chen, Yufeng Tang, Zheng Gong*. Differential Fault Analysis against White-box SM4 Implementations, ACNS-SCI Workshops 2025.
+    - >-
+      Jin Peng, Dachao Wang, Zheng Gong*. Improved Functional Bootstrapping of SM4 for Hybrid Homomorphic Encryption, ACNS-SCI Workshops 2025.
+    - >-
+      Luoqi Chen, Yufeng Tang, Liangju Zhao and Zheng Gong*. SIMD Optimizations of White-box Block Cipher Implementations with the Self-equivalence Framework, Inscrypt 2024, Springer LNCS 2024.
+    - >-
+      Hengxing Liu, Yupeng Zhang, Luoqi Chen, and Zheng Gong*. Implicit White-Box Implementations of Efficient Double-Block-Length MAC, BlockSys 2024, Communications in Computer and Information Science, vol 2264. pp.118-132, Springer, Singapore.
+    - >-
+      Bin Li, Yufeng Tang, Yupeng Zhang, Hengxing Liu, Di Li, Zheng Gong*. Cryptanalysis of Space-Hard Ciphers under Strong White-Box Security. IEEE ISPA 2023, pp. 368-374, doi: 10.1109/ISPA-BDCloud-SocialCom-SustainCom59178.2023.00080.
+    - >-
+      Yufeng Tang, Zheng Gong*, Liangju Zhao, Di Li and Zhe Liu. Unboxing ARX-Based White-Box Ciphers: Chosen-Plaintext Computation Analysis and Its Applications. IACR Transactions on Cryptographic Hardware and Embedded Systems (CHES), 2024(3).
+    - >-
+      Yufeng Tang, Zheng Gong*, Liangju Zhao, Bin Li. Revisiting the Computation Analysis against Internal Encodings in White-Box Implementations, CHES 2023(4). 493-522
+    - >-
+      Tongxia Deng, Ping Li, Shunzhi Yang, Yupeng Zhang, Zheng Gong, Ming Duan and Yiyuan Luo. A Deep-Learning Approach for Predicting Round Obfuscation in White-Box Block Ciphers, ACNS-SCI 2023, Springer.
+    - >-
+      Yufeng Tang, Zheng Gong*, Jinhai Chen and Nanjiang Xie. Higher-Order DCA Attacks on White-Box Implementations with Masking and Shuffling Countermeasures, IACR Transactions on Cryptographic Hardware and Embedded Systems, CHES 2023(1), 369-400.
+    - >-
+      Yufeng Tang, Zheng Gong*, Tao Sun, Jinhai Chen, and Fan Zhang. Adaptive Side-Channel Analysis Model and Its Applications to White-Box Block Cipher Implementations, Inscrypt 2021, Spinger LNCS 13007, pp. 399-417.
+    - >-
+      Nanjiang Xie, Zheng Gong*, Yufeng Tang, Lei Wang, Yamin Wen. Protecting White-Box Block Ciphers with GCM. IEEE DSC 2022.
+    - >-
+      Yuheng Yuan, Zhenzhong He, Zheng Gong* and Weidong Qiu, Acceleration of AES encryption with OpenCL, 9th Asia Joint Conference on Information Security (Asia JCIS). IEEE CS, pp.64-70, 2014 Sept.
+    - >-
+      Yamin Wen and Zheng Gong*, A Dynamic Matching Secret Handshake Scheme without Random Oracle, NSS 2014, Springer LNCS, pp.409-420, 2014.
+    - >-
+      Yee Wei Law, Zheng Gong, Tie Luo, Slaven Marusic and Marimuthu Palaniswami. Comparative Study of Multicast Authentication Schemes with Application to Wide-Area Measurement System, ACM AsiaCCS 2013, Proceedings of the 8th ACM SIGSAC symposium on Information, computer and communication, pp. 287-298, 2013.
+    - >-
+      Josep Balasch, Baris Ege, Thomas Eisenbarth, Benoit Gérard, Zheng Gong, et al. Compact Implementation and Performance Evaluation of Hash Functions in ATtiny Devices, The Eleventh Smart Card Research and Advanced Application Conference (CARDIS 2012), Springer LNCS 7771, pp. 158-172, 2013.
+    - >-
+      Shusheng Liu, Zheng Gong* and Libin Wang. Improved Related-Key Differential Attacks on Reduced-Round LBlock, ICICS 2012, Springer LNCS 7618, pp.58-69, 2012.
+    - >-
+      Thomas Eisenbath, Zheng Gong et al. Compact Implementation and Performance Evaluation of Block Ciphers in ATtiny Devices. AfricaCrypt 2012, Springer LNCS 7374, pp.172-187, 2012.
+    - >-
+      Yiyuan Luo, Xuejia Lai and Zheng Gong. Indifferentiability of Domain Extension Modes for Hash Functions. INTRUST 2011, LNCS 7222, Springer, pp. 138-155, 2012.
+    - >-
+      Zheng Gong*, Svetla Nikova and Yee Wei Law. KLEIN: A New Family of Lightweight Block Ciphers. RFIDSec 2011, LNCS 7055, pp. 1-18, 2012.
+    - >-
+      Zheng Gong and Marc X. Makkes. Hardware Trojan Side-Channels based on Physical Unclonable Functions. WISTP 2011, LNCS 6633, Springer, pp.294-303, 2011.
+    - >-
+      Bozhong Liu, Zheng Gong*, Weidong Qiu and Dong Zheng. On the Security of 4-bit Involutive S-boxes for Lightweight Designs. Information Security Practice and Experience, ISPEC 2011, LNCS 6672, Springer, pp.247-256, 2011.
+    - >-
+      Zheng Gong, Qiang Tang, Yee Wei Law and Hongyang Chen. KALwEN+: Practical Key Management Schemes for Gossip-Based Wireless Medical Sensor Networks, The 6th China International Conference on Information Security and Cryptology (Inscrypt 2010), LNCS 6584, Springer, pp. 268-283, 2011.
+    - >-
+      Zheng Gong, Pieter Hartel, Svetla Nikova and Bo Zhu. Towards Secure and Practical MACs for Body Sensor Networks. Progress in Cryptology - Indocrypt 2009. LNCS 5922, Springer, 2009.
+    - >-
+      Weidong Qiu, Yaowei Zhou, Bo Zhu, Yanfei Zheng, Mi Wen and Zheng Gong. Key-Insulated Encryption Based Key Pre-distribution Scheme for WSN. ISA 2009, LNCS 5576, Springer, pp. 200-209, 2009.
+    - >-
+      Zheng Gong, Xiangxue Li and Kefei Chen. Efficient partially blind signature scheme with provable security. The Twelfth Annual International Computing and Combinatorics Conference (COCOON'06), LNCS Vol.4112, pp.378-86, 2006.
+
+- name: Journal papers
+  entries:
+    - >-
+      李迪, 张裕鹏, 汤宇锋, 龚征*. 复杂应用场景下侧信道分析可移植性研究综述, 软件学报, 2026,37(1):442-463.
+    - >-
+      张裕鹏, 刘恒星, 李迪, 段明, 龚征*. 基于相关子域适应的跨设备建模侧信道攻击, 密码学报, 2025, 12(2): 443-456.
+    - >-
+      Xingfu Yan, Jiaju Ding, Fucai Luo, Zheng Gong, Wing W.Y. Ng, Yiyuan Luo. PP-MAD: Privacy-preserving multi-task data aggregation in mobile crowdsensing via blockchain, Computer Standards & Interfaces, Volume 94, August 2025, 104002.
+    - >-
+      Shunzhi Yang, Xiong Yang, Jin Ren, Liuchi Xu, Jinfeng Yang, Zhenhua Huang, Zheng Gong, Wenguang Wang. Adaptive Temperature Distillation Method for Mining Hard Samples'Knowledge. Neurocomputing, Springer, 2025.
+    - >-
+      Yamin Wen, Min Wan, Junying Zhao, Zheng Gong, Yuqiao Deng. RSH-BU: Revocable secret handshakes with backward unlinkability from VLR group signatures. Computer Standards & Interfaces, Volume 93, April 2025, 103966.
+    - >-
+      赵良驹, 汤宇锋, 龚征*. 白盒密码实现的侧信道分析技术综述, 网络空间安全学报, 网络空间安全科学学报, 2024, 2(6): 57-73.
+    - >-
+      Yamin Wen, Min Wan, Junying Zhao, Zheng Gong, Yuqiao Deng. RSH-BU: Revocable secret handshakes with backward unlinkability from VLR group signatures. Computer Standards & Interfaces, Volume 93, April 2025, 103966.
+    - >-
+      Yamin Wen, Jinyu Guo, Zheng Gong, Cong Lin. A New Private Mutual Authentication Scheme with Group Discovery. Journal of Information Security and Applications. 77 (2023) 103558.
+    - >-
+      Jinhai Chen, Zheng Gong*, Yufeng Tang, Xinfeng Dong. A comprehensive analysis of lightweight 8-bit sboxes from iterative structures. Journal of Information Security and Applications. 70 (2022) 103302.
+    - >-
+      Man Wei, Siwei Sun, Zihao Wei, Zheng Gong and Lei Hu. A smaller first-order DPA resistant AES implementation with no fresh randomness, SCIENCE CHINA Information Sciences, Sci China Inf Sci, 2022, 65: 169102.
+    - >-
+      Yufeng Tang, Zheng Gong*, Tao Sun, Jinhai Chen, Zhe Liu.	WBMatrix: An Optimized Matrix Library for White-Box Block Cipher Implementations. IEEE Transactions on Computers, 10.1109/TC.2022.3152449.
+    - >-
+      Yungen Wei, Zheng Gong*, Shunzhi Yang, Kai Ye, Yamin Wen. EdgeCRNN: an edge-computing oriented model of acoustic feature enhancement for keyword spotting, J Ambient Intell Human Comput 13, 1525-1535 (2022).
+    - >-
+      Zhenhua Huang, Shunzhi Yang, MengChu Zhou, Zhetao Li, Zheng Gong, Yunwen Chen. Feature Map Distillation of Thin Nets for Low-Resolution Object Recognition. IEEE Trans. Image Process. 31: 1364-1379 (2022).
+    - >-
+      Zhenhua Huang, Shunzhi Yang, Mengchu Zhou, Zheng Gong, Abdullah Abusorrah, Chen Lin, Zheng Huang. Making Accurate Object Detection at the Edge: Review and New Approach, Artificial Intelligence Review, 55, pages2245-2274 (2022).
+    - >-
+      Siyu Pang, Tingting Lin, Xuejia Lai and Zheng Gong. A White-Box Implementation of IDEA, Symmetry, 2021, 13, 1066. https://doi.org/10.3390/sym13061066.
+    - >-
+      Yamin Wen, Fangguo Zhang, Huaxiong Wang, Yinbin Miao and Zheng Gong*. Intersection-Policy Private Mutual Authentication from Authorized Private Set Intersection, SCIENCE CHINA Information Sciences (2020) 63: 122101.
+    - >-
+      Yamin Wen, Fangguo Zhang, Huaxiong Wang, Zheng Gong*, Yinbin Miao, Yuqiao Deng. A New Secret Handshake Scheme with Multi-Symptom Intersection for Mobile Healthcare Social Networks. Information Science, 520: 142-154 (2020).
+    - >-
+      Guohong Liao, Zheng Gong*, Zheng Huang, and Weidong Qiu. A generic optimization method of Multivariate Systems on Graphic Processing Units. Soft Computing, 22(23): 7857-7864 (2018).
+    - >-
+      Lu Zhou, Chunhua Su, Yamin Wen, Weijie Li, and Zheng Gong. Towards Practical White-Box Lightweight Block Cipher Implementations for IoTs. Future Generation Computer Systems Volume 86, September 2018, Pages 507-514.
+    - >-
+      Yamin Wen, Zheng Gong*, Zhengan Huang and Weidong Qiu. A New Efficient Authorized Private Set Intersection Protocol from Schnorr Signature and Its Applications, Cluster Computing, Springer, 21(1): 287-297 (2018).
+    - >-
+      Xinjie ZHAO, Fan ZHANG, Shize GUO and Zheng GONG. Optimal Model Search for Hardware Trojan based Bit-level Fault Attack on Block Ciphers. SCIENCE CHINA Information Sciences 61(3): 039106:1-039106:3 (2018)
+    - >-
+      Shaohua Tang, Weijian Li, Jianhao Wu, Zheng Gong, Ming Tang.Power Analysis Attacks against FPGA Implementation of KLEIN, SECURITY AND COMMUNICATION NETWORKS, 9(18): 5849-5857 (2016).
+    - >-
+      Bozhong Liu, Zheng Gong and Weidong Qiu, Automatic Search of Threshold Implementations of 4-Bit S-boxes Resisting DPA, Chinese Journal of Electronics, Vol.26, No.1, January 2017, pp. 93-100.
+    - >-
+      Bozhong Liu, Weidong Qiu, Lin Jiang, and Zheng Gong. Software pipelining for graphic processing unit acceleration: Partition, scheduling and granularity, International Journal of High Performance Computing Applications, 30(2): 169-185, 2016.
+    - >-
+      Weidong Qiu, Zheng Gong*, Yidong Guo, Bozhong Liu, Xiaoming Tang and Yuheng Yuan. GPU-Based High Performance Password Recovery Technique for Hash Functions, Journal of Information Science and Engineering, Vol.32, 97-112, 2016.
+    - >-
+      GONG Zheng*, LIU Shusheng, WEN Yamin, LUO Yiyuan, QIU Weidong. Biclique Cryptanalysis Using Balanced Complete Bipartite Subgraphs, SCIENCE CHINA Information Sciences, 2016, 59(4): 049101(3).
+    - >-
+      Yamin Wen, Zheng Gong*, Private Mutual Authentications with Fuzzy Matching, Int.J. High Performance System Architecture, Vol. 5, No.1, 2014, pp.3-12.
+    - >-
+      Zheng Gong, Pieter Hartel, Svetla Nikova, Shaohua Tang and Bo Zhu. TuLP: A New Family of Lightweight Message Authentication Code for Body Sensor Networks. Journal of Computer Science and Technology, 29(1), pp.53-69, 2014.
+    - >-
+      Shusheng Liu, Zheng Gong* and Libin Wang. Cryptanalysis of Reduced-Round DASH, Journal of Computer Science and Technology. 28(1): 159-164 Jan. 2013.
+    - >-
+      Yee Wei Law, Giorgi Moniava, Zheng Gong, Pieter Hartel and Marimuthu Palaniswami. KALwEN: A New Practical and Interoperable Key Management Scheme for Body Sensor Networks. Security and Communication Networks, Wiley InterScience. Volume 4, Issue 11, pages 1309-1329, November 2011.
+    - >-
+      Weidong Qiu, Zheng Gong, Bozhong Liu, Yu Long and Kefei Chen. Restrictive partially blind signature for resource-constrained information systems. Knowledge and Information Systems. Springer, 26(1): 87-103, 2011.
+    - >-
+      Zheng Gong, Weidong Qiu, Zheng Huang and Kefei Chen. Transitive Signature from LFSR. Journal of Information Science and Engineering. 2010, vol. 26(1), pp. 131-143.
+    - >-
+      Yiyuan Luo, Xuejia Lai, Zheng Gong. Pseudorandomness Analysis of the Lai-Massey Scheme, Information Processing Letters, Volume 111 (2), pages 90 - 96, October, 2010.
+    - >-
+      Zheng Gong, Yu Long, Xuan Hong and Kefei Chen. Practical Certificateless Aggregate Signatures from Bilinear Maps. Journal of Information Science and Engineering. 2010, vol. 26(6), pp. 2093-2106.
+    - >-
+      Zheng Huang, Zheng Gong and Qiang Li. Batch Secret Sharing for Secure Multiparty Computation in Asynchronous Network. Journal of Shanghai Jiaotong University, 14(1), pp. 112-116, Feb 2009.
+    - >-
+      Xuan Hong, Kefei Chen, Xiangxue Li and Zheng Gong. A Universal Composability Framework for Analysis of Proxy Threshold Signature. Journal of Shanghai Jiaotong University. 14(1), pp. 107-111, Feb 2009.
+    - >-
+      Zheng Gong, Xuejia Lai and Kefei Chen. A Synthetic Indifferentiability Analysis of Block-Cipher-Based Hash Functions. Designs, Codes and Cryptography,  Springer. 48:3, pp. 293-305, September 2008.
+    - >-
+      Zheng Gong, Xiangxue Li, Zheng Dong and Kefei Chen. A Generic Construction for Intrusion-Resilient Signature from LFSR. Journal of Information Science and Engineering, 24(5), pp. 1347-1360, 2008.
+

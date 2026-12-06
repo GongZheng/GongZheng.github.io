@@ -1,113 +1,204 @@
-<h2>Zheng Gong's Bibliography at GitHub</h2>
-<HR align=left style="FILTER: alpha(opacity=100,finishopacity=0,style=3)" width="80%" color=#987cb9 SIZE=3>
-<img src="./myportrait.png" height="200" width="150">
-<h3>Contact Information</h3>
-<h4>Prof.Zheng Gong</h3>
-<p>Current affiliation: School of Computer Science, South China Normal University</p>
-<p>Office: 410-412</p>
-<p>Telefone: +86-21-85211353-405</p>
-<p>E-mail: cis.gong(YouKonw)gmail.com</p>
+---
+layout: none
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research, publications, and projects of Professor Zheng Gong at South China Normal University.">
+  <title>Zheng Gong | Academic Homepage</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172439;
+      --muted: #516178;
+      --line: #dce4ee;
+      --blue: #1657ad;
+      --paper: #fff;
+    }
 
-<HR align=left style="border:1 dashed #987cb9" width="80%" color=#987cb9 SIZE=1>
-<h3>Reseach interests (Last but not least)</h3>
-<ul>
-<li>(Lightweight) Symmetric-key algorithms</li>
-<li>White-box cryptography</li>
-<li>IoT Security</li>
-<li>GPU Computing</li>
-</ul>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f4f7fb;
+      color: var(--ink);
+      font: 1rem/1.65 Inter, system-ui, sans-serif;
+    }
+    a { color: var(--blue); }
+    a:hover { text-decoration: underline; }
+    :focus-visible { outline: 3px solid #307bdd; outline-offset: 4px; }
+    h1, h2, h3, p { margin: 0; }
+    h2 { font-size: 1.5rem; letter-spacing: -.025em; }
+    h3 { font-size: 1.05rem; }
+    .wrap { width: min(70rem, calc(100% - 2rem)); margin-inline: auto; }
+    .top { border-bottom: 1px solid var(--line); background: var(--paper); }
+    .top .wrap, .top nav, .actions, .section-heading {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .75rem 1.4rem;
+    }
+    .top .wrap, .section-heading { justify-content: space-between; }
+    .top .wrap { padding-block: .95rem; }
+    .top a { text-decoration: none; font-size: .9rem; }
+    .top a:hover { text-decoration: underline; }
+    .brand { color: var(--ink); font-weight: 750; }
+    main { padding-block: clamp(1.25rem, 4vw, 3rem); }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 2rem;
+      padding: clamp(1.4rem, 5vw, 3.6rem);
+      border-radius: 1.25rem;
+      color: white;
+      background: radial-gradient(ellipse at top right, #245990, transparent 63%), #12253f;
+    }
+    .role { color: #bcd9ff; font-weight: 650; }
+    h1 {
+      font-size: clamp(2.8rem, 7vw, 5rem);
+      line-height: 1.05;
+      letter-spacing: -.06em;
+      margin-block: .35rem .8rem;
+    }
+    .affiliation { color: #e3edf9; }
+    .portrait {
+      display: block;
+      width: clamp(7rem, 17vw, 11rem);
+      height: auto;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: .85rem;
+      border: 4px solid #ffffff40;
+    }
+    .actions { margin-top: 1.5rem; gap: .65rem; }
+    .button {
+      display: inline-block;
+      border-radius: .55rem;
+      padding: .45rem .85rem;
+      background: white;
+      color: #16375b;
+      text-decoration: none;
+      font-weight: 650;
+      font-size: .9rem;
+    }
+    .button.secondary { background: transparent; color: white; border: 1px solid #ffffff70; }
+    .overview { display: grid; grid-template-columns: 1.2fr 1fr; gap: 1rem; margin-block: 1rem; }
+    .panel {
+      padding: clamp(1.15rem, 3vw, 2rem);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      min-width: 0;
+    }
+    .tags { display: flex; flex-wrap: wrap; gap: .55rem; list-style: none; padding: 0; margin: .85rem 0 0; }
+    .tags li { padding: .3rem .65rem; border-radius: 2rem; background: #eaf2fe; color: #254a7a; font-size: .9rem; }
+    dl { margin: .75rem 0 0; }
+    dl div { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: .5rem; }
+    dt { color: var(--muted); }
+    dd { margin: 0; overflow-wrap: anywhere; }
+    .archive + .archive { margin-top: 1rem; }
+    .group { margin-top: .9rem; border: 1px solid var(--line); border-radius: .65rem; }
+    summary { padding: .75rem 1rem; cursor: pointer; font-weight: 700; }
+    summary:hover { color: var(--blue); }
+    .entries { padding: 0 1.25rem 0 2.75rem; margin: 0; }
+    .entries li { padding: .75rem 0 .75rem .2rem; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+    .entries li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
+    .funding { margin-top: 1rem; }
+    .funding .entries { padding-inline: 1.55rem 0; }
+    footer { padding-bottom: 2rem; color: var(--muted); font-size: .9rem; }
 
-<HR align=left style="border:1 dashed #987cb9" width="80%" color=#987cb9 SIZE=1>
-<h3>Publications list</h3>
-<p>Please retrieve my publication lists from <a href="https://dblp.uni-trier.de/pers/hd/g/Gong:Zheng">My DBLP</a></p>
+    @media (max-width: 40rem) {
+      .hero, .overview { grid-template-columns: 1fr; }
+      .hero { gap: 1rem; }
+      .portrait { grid-row: 1; }
+      .top nav { gap: .3rem .9rem; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#top">Zheng Gong</a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<li>Conference papers</li>
-<ol>
-    <li>Bin Li, Yufeng Tang, Yupeng Zhang, Hengxing Liu, Di Li, Zheng Gong*. Cryptanalysis of Space-Hard Ciphers under Strong White-Box Security. IEEE ISPA 2023, pp. 368-374, doi: 10.1109/ISPA-BDCloud-SocialCom-SustainCom59178.2023.00080.</li>
-    <li>Hengxing Liu, Yupeng Zhang, Luoqi Chen, and Zheng Gong*. Implicit White-Box Implementations of Efficient Double-Block-Length MAC, BlockSys 2024, Springer LNCS, 2024.</li>
-    <li>Yufeng Tang, Zheng Gong*, Liangju Zhao, Di Li and Zhe Liu. Unboxing ARX-Based White-Box Ciphers: Chosen-Plaintext Computation Analysis and Its Applications. IACR Transactions on Cryptographic Hardware and Embedded Systems (CHES), 2024(3).</li>
-    <li>Yufeng Tang, Zheng Gong*, Liangju Zhao, Bin Li. Revisiting the Computation Analysis against Internal Encodings in White-Box Implementations, CHES 2023(4). 493-522</li>
-    <li>Tongxia Deng, Ping Li, Shunzhi Yang, Yupeng Zhang, Zheng Gong, Ming Duan and Yiyuan Luo. A Deep-Learning Approach for Predicting Round Obfuscation in White-Box Block Ciphers, ACNS-SCI 2023, Springer.</li>
-    <li>Yufeng Tang, Zheng Gong*, Jinhai Chen and Nanjiang Xie. Higher-Order DCA Attacks on White-Box Implementations with Masking and Shuffling Countermeasures, IACR Transactions on Cryptographic Hardware and Embedded Systems, CHES 2023(1), 369-400.</li>
-    <li>Yufeng Tang, Zheng Gong*, Tao Sun, Jinhai Chen, and Fan Zhang. Adaptive Side-Channel Analysis Model and Its Applications to White-Box Block Cipher Implementations, Inscrypt 2021, Spinger LNCS 13007, pp. 399-417.</li>
-    <li>Nanjiang Xie, Zheng Gong*, Yufeng Tang, Lei Wang, Yamin Wen. Protecting White-Box Block Ciphers with GCM. IEEE DSC 2022.</li>
-    <li>Yuheng Yuan, Zhenzhong He, Zheng Gong* and Weidong Qiu, Acceleration of AES encryption with OpenCL, 9th Asia Joint Conference on Information Security (Asia JCIS). IEEE CS, pp.64-70, 2014 Sept.</li>
-    <li>Yamin Wen and Zheng Gong*, A Dynamic Matching Secret Handshake Scheme without Random Oracle, NSS 2014, Springer LNCS, pp.409-420, 2014.</li>
-    <li>Yee Wei Law, Zheng Gong, Tie Luo, Slaven Marusic and Marimuthu Palaniswami. Comparative Study of Multicast Authentication Schemes with Application to Wide-Area Measurement System, ACM AsiaCCS 2013, Proceedings of the 8th ACM SIGSAC symposium on Information, computer and communication, pp. 287-298, 2013.</li>
-    <li>Josep Balasch, Baris Ege, Thomas Eisenbarth, Benoit Gérard, Zheng Gong, et al. Compact Implementation and Performance Evaluation of Hash Functions in ATtiny Devices, The Eleventh Smart Card Research and Advanced Application Conference (CARDIS 2012), Springer LNCS 7771, pp. 158-172, 2013.</li>
-    <li>Shusheng Liu, Zheng Gong* and Libin Wang. Improved Related-Key Differential Attacks on Reduced-Round LBlock, ICICS 2012, Springer LNCS 7618, pp.58-69, 2012.</li>
-    <li>Thomas Eisenbath, Zheng Gong et al. Compact Implementation and Performance Evaluation of Block Ciphers in ATtiny Devices. AfricaCrypt 2012, Springer LNCS 7374, pp.172-187, 2012.</li>
-    <li>Yiyuan Luo, Xuejia Lai and Zheng Gong. Indifferentiability of Domain Extension Modes for Hash Functions. INTRUST 2011, LNCS 7222, Springer, pp. 138-155, 2012.</li>
-    <li>Zheng Gong*, Svetla Nikova and Yee Wei Law. KLEIN: A New Family of Lightweight Block Ciphers. RFIDSec 2011, LNCS 7055, pp. 1-18, 2012.</li>
-    <li>Zheng Gong and Marc X. Makkes. Hardware Trojan Side-Channels based on Physical Unclonable Functions. WISTP 2011, LNCS 6633, Springer, pp.294-303, 2011.</li>
-    <li>Bozhong Liu, Zheng Gong*, Weidong Qiu and Dong Zheng. On the Security of 4-bit Involutive S-boxes for Lightweight Designs. Information Security Practice and Experience, ISPEC 2011, LNCS 6672, Springer, pp.247-256, 2011.</li>
-    <li>Zheng Gong, Qiang Tang, Yee Wei Law and Hongyang Chen. KALwEN+: Practical Key Management Schemes for Gossip-Based Wireless Medical Sensor Networks, The 6th China International Conference on Information Security and Cryptology (Inscrypt 2010), LNCS 6584, Springer, pp. 268-283, 2011.</li>
-    <li>Zheng Gong, Pieter Hartel, Svetla Nikova and Bo Zhu. Towards Secure and Practical MACs for Body Sensor Networks. Progress in Cryptology - Indocrypt 2009. LNCS 5922, Springer, 2009.</li>
-    <li>Weidong Qiu, Yaowei Zhou, Bo Zhu, Yanfei Zheng, Mi Wen and Zheng Gong. Key-Insulated Encryption Based Key Pre-distribution Scheme for WSN. ISA 2009, LNCS 5576, Springer, pp. 200-209, 2009.</li>
-    <li>Zheng Gong, Xiangxue Li and Kefei Chen. Efficient partially blind signature scheme with provable security. The Twelfth Annual International Computing and Combinatorics Conference (COCOON'06), LNCS Vol.4112, pp.378-86, 2006.</li>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="profile-name">
+      <div>
+        <p class="role">Professor</p>
+        <h1 id="profile-name">Zheng Gong</h1>
+        <p class="affiliation">School of Computer Science<br>South China Normal University</p>
+        <div class="actions">
+          <a class="button" href="https://dblp.uni-trier.de/pers/hd/g/Gong:Zheng">DBLP</a>
+          <a class="button secondary" href="https://github.com/GongZheng">GitHub</a>
+          <a class="button secondary" href="https://github.com/GongZheng/GongZheng.github.io/blob/master/README.md">Résumé</a>
+        </div>
+      </div>
+      <img class="portrait" src="./myportrait.png" width="150" height="200" alt="Portrait of Zheng Gong">
+    </section>
 
-</ol>
+    <div class="overview">
+      <section class="panel" id="research">
+        <h2>Research interests</h2>
+        <ul class="tags">
+          <li>Lightweight and symmetric-key algorithms</li>
+          <li>White-box cryptography</li>
+          <li>IoT security</li>
+          <li>GPU computing</li>
+        </ul>
+      </section>
+      <section class="panel" id="contact">
+        <h2>Contact</h2>
+        <dl>
+          <div><dt>Office</dt><dd>410–412</dd></div>
+          <div><dt>Phone</dt><dd>+86-21-85211353-405</dd></div>
+          <div><dt>Email</dt><dd>cis.gong [at] gmail.com</dd></div>
+        </dl>
+      </section>
+    </div>
 
-<li>Journal papers</li>
-<ol>
-    <li>Yamin Wen, Min Wan, Junying Zhao, Zheng Gong, Yuqiao Deng. RSH-BU: Revocable secret handshakes with backward unlinkability from VLR group signatures. Computer Standards & Interfaces, Volume 93, April 2025, 103966.</li>
-    <li>Yamin Wen, Jinyu Guo, Zheng Gong, Cong Lin. A New Private Mutual Authentication Scheme with Group Discovery. Journal of Information Security and Applications. 77 (2023) 103558.</li>
-    <li>Jinhai Chen, Zheng Gong*, Yufeng Tang, Xinfeng Dong. A comprehensive analysis of lightweight 8-bit sboxes from iterative structures. Journal of Information Security and Applications. 70 (2022) 103302.</li>
-    <li>Man Wei, Siwei Sun, Zihao Wei, Zheng Gong and Lei Hu. A smaller first-order DPA resistant AES implementation with no fresh randomness, SCIENCE CHINA Information Sciences, Sci China Inf Sci, 2022, 65: 169102.</li>
-    <li>Yufeng Tang, Zheng Gong*, Tao Sun, Jinhai Chen, Zhe Liu.	WBMatrix: An Optimized Matrix Library for White-Box Block Cipher Implementations. IEEE Transactions on Computers, 10.1109/TC.2022.3152449. </li>
-    <li>Yungen Wei, Zheng Gong*, Shunzhi Yang, Kai Ye, Yamin Wen. EdgeCRNN: an edge-computing oriented model of acoustic feature enhancement for keyword spotting, J Ambient Intell Human Comput 13, 1525-1535 (2022).</li>
-    <li>Zhenhua Huang, Shunzhi Yang, MengChu Zhou, Zhetao Li, Zheng Gong, Yunwen Chen. Feature Map Distillation of Thin Nets for Low-Resolution Object Recognition. IEEE Trans. Image Process. 31: 1364-1379 (2022).</li>
-    <li>Zhenhua Huang, Shunzhi Yang, Mengchu Zhou, Zheng Gong, Abdullah Abusorrah, Chen Lin, Zheng Huang. Making Accurate Object Detection at the Edge: Review and New Approach, Artificial Intelligence Review, 55, pages2245-2274 (2022).</li>
-    <li>Siyu Pang, Tingting Lin, Xuejia Lai and Zheng Gong. A White-Box Implementation of IDEA, Symmetry, 2021, 13, 1066. https://doi.org/10.3390/sym13061066.</li>
-    <li>Yamin Wen, Fangguo Zhang, Huaxiong Wang, Yinbin Miao and Zheng Gong*. Intersection-Policy Private Mutual Authentication from Authorized Private Set Intersection, SCIENCE CHINA Information Sciences (2020) 63: 122101.</li>
-    <li>Yamin Wen, Fangguo Zhang, Huaxiong Wang, Zheng Gong*, Yinbin Miao, Yuqiao Deng. A New Secret Handshake Scheme with Multi-Symptom Intersection for Mobile Healthcare Social Networks. Information Science, 520: 142-154 (2020).</li>
-    <li>Guohong Liao, Zheng Gong*, Zheng Huang, and Weidong Qiu. A generic optimization method of Multivariate Systems on Graphic Processing Units. Soft Computing, 22(23): 7857-7864 (2018).</li>
-    <li>Lu Zhou, Chunhua Su, Yamin Wen, Weijie Li, and Zheng Gong. Towards Practical White-Box Lightweight Block Cipher Implementations for IoTs. Future Generation Computer Systems Volume 86, September 2018, Pages 507-514.</li>
-    <li>Yamin Wen, Zheng Gong*, Zhengan Huang and Weidong Qiu. A New Efficient Authorized Private Set Intersection Protocol from Schnorr Signature and Its Applications, Cluster Computing, Springer, 21(1): 287-297 (2018).</li>
-    <li>Xinjie ZHAO, Fan ZHANG, Shize GUO and Zheng GONG. Optimal Model Search for Hardware Trojan based Bit-level Fault Attack on Block Ciphers. SCIENCE CHINA Information Sciences 61(3): 039106:1-039106:3 (2018)</li>
-    <li>Shaohua Tang, Weijian Li, Jianhao Wu, Zheng Gong, Ming Tang.Power Analysis Attacks against FPGA Implementation of KLEIN, SECURITY AND COMMUNICATION NETWORKS, 9(18): 5849-5857 (2016).</li>
-    <li>Bozhong Liu, Zheng Gong and Weidong Qiu, Automatic Search of Threshold Implementations of 4-Bit S-boxes Resisting DPA, Chinese Journal of Electronics, Vol.26, No.1, January 2017, pp. 93-100.</li>
-    <li>Bozhong Liu, Weidong Qiu, Lin Jiang, and Zheng Gong. Software pipelining for graphic processing unit acceleration: Partition, scheduling and granularity, International Journal of High Performance Computing Applications, 30(2): 169-185, 2016.</li>
-    <li>Weidong Qiu, Zheng Gong*, Yidong Guo, Bozhong Liu, Xiaoming Tang and Yuheng Yuan. GPU-Based High Performance Password Recovery Technique for Hash Functions, Journal of Information Science and Engineering, Vol.32, 97-112, 2016.</li>
-    <li>GONG Zheng*, LIU Shusheng, WEN Yamin, LUO Yiyuan, QIU Weidong. Biclique Cryptanalysis Using Balanced Complete Bipartite Subgraphs, SCIENCE CHINA Information Sciences, 2016, 59(4): 049101(3).</li>
-    <li>Yamin Wen, Zheng Gong*, Private Mutual Authentications with Fuzzy Matching, Int.J. High Performance System Architecture, Vol. 5, No.1, 2014, pp.3-12.</li>
-    <li>Zheng Gong, Pieter Hartel, Svetla Nikova, Shaohua Tang and Bo Zhu. TuLP: A New Family of Lightweight Message Authentication Code for Body Sensor Networks. Journal of Computer Science and Technology, 29(1), pp.53-69, 2014.</li>
-    <li>Shusheng Liu, Zheng Gong* and Libin Wang. Cryptanalysis of Reduced-Round DASH, Journal of Computer Science and Technology. 28(1): 159-164 Jan. 2013.</li>
-    <li>Yee Wei Law, Giorgi Moniava, Zheng Gong, Pieter Hartel and Marimuthu Palaniswami. KALwEN: A New Practical and Interoperable Key Management Scheme for Body Sensor Networks. Security and Communication Networks, Wiley InterScience. Volume 4, Issue 11, pages 1309-1329, November 2011.</li>
-    <li>Weidong Qiu, Zheng Gong, Bozhong Liu, Yu Long and Kefei Chen. Restrictive partially blind signature for resource-constrained information systems. Knowledge and Information Systems. Springer, 26(1): 87-103, 2011.</li>
-    <li>Zheng Gong, Weidong Qiu, Zheng Huang and Kefei Chen. Transitive Signature from LFSR. Journal of Information Science and Engineering. 2010, vol. 26(1), pp. 131-143. </li>
-    <li>Yiyuan Luo, Xuejia Lai, Zheng Gong. Pseudorandomness Analysis of the Lai-Massey Scheme, Information Processing Letters, Volume 111 (2), pages 90 - 96, October, 2010.</li>
-    <li>Zheng Gong, Yu Long, Xuan Hong and Kefei Chen. Practical Certificateless Aggregate Signatures from Bilinear Maps. Journal of Information Science and Engineering. 2010, vol. 26(6), pp. 2093-2106.</li>
-    <li>Zheng Huang, Zheng Gong and Qiang Li. Batch Secret Sharing for Secure Multiparty Computation in Asynchronous Network. Journal of Shanghai Jiaotong University, 14(1), pp. 112-116, Feb 2009.</li>
-    <li>Xuan Hong, Kefei Chen, Xiangxue Li and Zheng Gong. A Universal Composability Framework for Analysis of Proxy Threshold Signature. Journal of Shanghai Jiaotong University. 14(1), pp. 107-111, Feb 2009.</li>
-    <li>Zheng Gong, Xuejia Lai and Kefei Chen. A Synthetic Indifferentiability Analysis of Block-Cipher-Based Hash Functions. Designs, Codes and Cryptography,  Springer. 48:3, pp. 293-305, September 2008.</li>
-    <li>Zheng Gong, Xiangxue Li, Zheng Dong and Kefei Chen. A Generic Construction for Intrusion-Resilient Signature from LFSR. Journal of Information Science and Engineering, 24(5), pp. 1347-1360, 2008.</li>
+    <section class="panel archive" id="publications">
+      <div class="section-heading">
+        <h2>Publications</h2>
+        <a href="https://dblp.uni-trier.de/pers/hd/g/Gong:Zheng">View on DBLP →</a>
+      </div>
+      {% for group in site.data.publications %}
+      <details class="group">
+        <summary>{{ group.name | escape }} ({{ group.entries | size }})</summary>
+        <ol class="entries">
+          {% for entry in group.entries %}
+          <li>{{ entry | escape }}</li>
+          {% endfor %}
+        </ol>
+      </details>
+      {% endfor %}
+    </section>
 
-</ol>
+    <section class="panel archive" id="projects">
+      <h2>Funded projects</h2>
+      {% for group in site.data.projects %}
+      <section class="funding">
+        <h3>{{ group.name | escape }}</h3>
+        <ol class="entries">
+          {% for entry in group.entries %}
+          <li>{{ entry | escape }}</li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% endfor %}
+    </section>
+  </main>
 
-<HR align=left style="border:1 dashed #987cb9" width="80%" color=#987cb9 SIZE=1>
-<h3>Projects list</h3>
-<ul>
-<li>National Fund</li>
-<ol>
-<li>2018/09~2020/10, National Cryptography Development Fund (MMJJ20180206), Practical White-box Block Ciphers for Resource-Constraint Environments</li>
-<li>2016/01~2019/12, National Science Fund of China (NSFC), Grant No. 61572028, Cryptanalysis and Design of Ligthweight Hash Functions</li>
-<li>2012/01~2014/12, National Science Fund of China (NSFC), Grant No. 61100201, The Design and Analysis of Lightweight Block Ciphers</li>
-</ol>
-
-<li>Provincial Fund</li>
-<ol>
-<li>2018/01-2019/12, The science and technology project of Guangzhou (201802010044), Open services platform for IoT devices information security and its applications</li>
-<li>2016/01-2017/12, The science and technology project of Guangdong (2016B010125002), Mobile Internet Application Information Security Services Platform Based on SWP-SIM</li>
-</ol>
-
-<li>Commercial Fund</li>
-<ol>
-<li>2017/06-2018/12, Aisino Research Institute, MobileSign and App Security Project</li>
-</ol>
-</ul>
-
-<p>Please retrieve my resume for more detailed information <a href="https://github.com/GongZheng/GongZheng.github.io/blob/master/README.md">My Resume</a></p>
-
-<HR align=left style="border:1 dashed #987cb9" width="80%" color=#987cb9 SIZE=1>
-<I>Last modify date: 2018/09/12</I>
+  <footer class="wrap">
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
