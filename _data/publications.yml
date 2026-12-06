@@ -1,10 +1,6 @@
 - name: Conference papers
   entries:
     - >-
-      Liangju Zhao, Yufeng Tang, Di Li, Chun Li, Zheng Gong*, Fan Zhang. Fix Decoded Difference Fault Analysis on ARX-based White-box Implementations. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, accepted.
-    - >-
-      Di Li, Chun Li, Yufeng Tang, Yupeng Zhang, Zheng Gong*. Portability of Profiling Side-channel Analysis: A Case Study Using Adjustable Implementations of Block Ciphers. IEEE Transactions on Information Forensics and Security, vol. 21, pp. 1021-1035, 2026, DOI:10.1109/TIFS.2026.3651997.
-    - >-
       Di Li, Zheng Gong*, Yufeng Tang, Chun Li. DS-NSCA: Differentiable Search for Non-Profiling Side-channel Analysis. CHES 2026 issue 2.
     - >-
       Yufeng Tang, Zheng Gong*, Jian Guo, Xiaoyang Dong, Liangju Zhao. Towards Combined Countermeasures against Differential Computation and Fault Analysis: An Approach with the ASASA Structure. ASIACRYPT 2025. Lecture Notes in Computer Science, vol 16246. Springer, Singapore. https://doi.org/10.1007/978-981-95-5096-8_14.
@@ -63,6 +59,10 @@
 
 - name: Journal papers
   entries:
+    - >-
+      Liangju Zhao, Yufeng Tang, Di Li, Chun Li, Zheng Gong*, Fan Zhang. Fix Decoded Difference Fault Analysis on ARX-based White-box Implementations. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, accepted.
+    - >-
+      Di Li, Chun Li, Yufeng Tang, Yupeng Zhang, Zheng Gong*. Portability of Profiling Side-channel Analysis: A Case Study Using Adjustable Implementations of Block Ciphers. IEEE Transactions on Information Forensics and Security, vol. 21, pp. 1021-1035, 2026, DOI:10.1109/TIFS.2026.3651997.
     - >-
       李迪, 张裕鹏, 汤宇锋, 龚征*. 复杂应用场景下侧信道分析可移植性研究综述, 软件学报, 2026,37(1):442-463.
     - >-
